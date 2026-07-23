@@ -3,9 +3,9 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "9.0.0"
+      "Version": "10.0.4"
     },
-    "CreationDate": "2025-10-28T20:16:29-07:00"
+    "CreationDate": "2026-07-22T21:35:12-07:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -14,11 +14,11 @@
       "Revision": "rev?"
     },
     "Size": {
-      "X": 57.05,
-      "Y": 92.45
+      "X": 62.1784,
+      "Y": 73.9894
     },
     "LayerNumber": 4,
-    "BoardThickness": 0.19,
+    "BoardThickness": 1.6,
     "Finish": "None"
   },
   "DesignRules": [
@@ -27,9 +27,7 @@
       "PadToPad": 0.1,
       "PadToTrack": 0.1,
       "TrackToTrack": 0.1,
-      "MinLineWidth": 0.2,
-      "TrackToRegion": 0.1,
-      "RegionToRegion": 0.1
+      "MinLineWidth": 0.17
     },
     {
       "Layers": "Inner",
@@ -37,8 +35,8 @@
       "PadToTrack": 0.0,
       "TrackToTrack": 0.1,
       "MinLineWidth": 0.2,
-      "TrackToRegion": 0.1,
-      "RegionToRegion": 0.1
+      "TrackToRegion": 0.2,
+      "RegionToRegion": 0.2
     }
   ],
   "FilesAttributes": [
@@ -49,12 +47,12 @@
     },
     {
       "Path": "stm32_ethernet_dongle-In1_Cu.gbr",
-      "FileFunction": "Copper,L5,Inr",
+      "FileFunction": "Copper,L2,Inr",
       "FilePolarity": "Positive"
     },
     {
       "Path": "stm32_ethernet_dongle-In2_Cu.gbr",
-      "FileFunction": "Copper,L7,Inr",
+      "FileFunction": "Copper,L3,Inr",
       "FilePolarity": "Positive"
     },
     {
@@ -119,7 +117,7 @@
     },
     {
       "Type": "Dielectric",
-      "Thickness": 0.01,
+      "Thickness": 0.1,
       "Material": "FR4",
       "Name": "F.Cu/In1.Cu",
       "Notes": "Type: dielectric layer 1 (from F.Cu to In1.Cu)"
@@ -131,7 +129,7 @@
     },
     {
       "Type": "Dielectric",
-      "Thickness": 0.01,
+      "Thickness": 1.24,
       "Material": "FR4",
       "Name": "In1.Cu/In2.Cu",
       "Notes": "Type: dielectric layer 2 (from In1.Cu to In2.Cu)"
@@ -143,7 +141,7 @@
     },
     {
       "Type": "Dielectric",
-      "Thickness": 0.01,
+      "Thickness": 0.1,
       "Material": "FR4",
       "Name": "In2.Cu/B.Cu",
       "Notes": "Type: dielectric layer 3 (from In2.Cu to B.Cu)"
