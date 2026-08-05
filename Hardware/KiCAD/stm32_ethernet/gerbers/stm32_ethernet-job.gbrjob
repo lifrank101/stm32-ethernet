@@ -5,17 +5,17 @@
       "Application": "Pcbnew",
       "Version": "10.0.4"
     },
-    "CreationDate": "2026-07-22T21:35:12-07:00"
+    "CreationDate": "2026-08-02T13:34:16-07:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
-      "Name": "stm32_ethernet_dongle",
-      "GUID": "73746d33-325f-4657-9468-65726e65745f",
+      "Name": "stm32_ethernet",
+      "GUID": "73746d33-325f-4657-9468-65726e65742e",
       "Revision": "rev?"
     },
     "Size": {
       "X": 62.1784,
-      "Y": 73.9894
+      "Y": 68.5478
     },
     "LayerNumber": 4,
     "BoardThickness": 1.6,
@@ -41,57 +41,57 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "stm32_ethernet_dongle-F_Cu.gbr",
+      "Path": "stm32_ethernet-F_Cu.gbr",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stm32_ethernet_dongle-In1_Cu.gbr",
+      "Path": "stm32_ethernet-In1_Cu.gbr",
       "FileFunction": "Copper,L2,Inr",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stm32_ethernet_dongle-In2_Cu.gbr",
+      "Path": "stm32_ethernet-In2_Cu.gbr",
       "FileFunction": "Copper,L3,Inr",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stm32_ethernet_dongle-B_Cu.gbr",
+      "Path": "stm32_ethernet-B_Cu.gbr",
       "FileFunction": "Copper,L4,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stm32_ethernet_dongle-F_Paste.gbr",
+      "Path": "stm32_ethernet-F_Paste.gbr",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stm32_ethernet_dongle-B_Paste.gbr",
+      "Path": "stm32_ethernet-B_Paste.gbr",
       "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stm32_ethernet_dongle-F_Silkscreen.gbr",
+      "Path": "stm32_ethernet-F_Silkscreen.gbr",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stm32_ethernet_dongle-B_Silkscreen.gbr",
+      "Path": "stm32_ethernet-B_Silkscreen.gbr",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "stm32_ethernet_dongle-F_Mask.gbr",
+      "Path": "stm32_ethernet-F_Mask.gbr",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "stm32_ethernet_dongle-B_Mask.gbr",
+      "Path": "stm32_ethernet-B_Mask.gbr",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "stm32_ethernet_dongle-Edge_Cuts.gbr",
+      "Path": "stm32_ethernet-Edge_Cuts.gbr",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }

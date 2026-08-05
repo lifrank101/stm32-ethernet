@@ -49,7 +49,7 @@
 			)
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc"
 					(page "2")
 				)
@@ -95,7 +95,7 @@
 			)
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc"
 					(page "3")
 				)
@@ -141,7 +141,7 @@
 			)
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc"
 					(page "4")
 				)

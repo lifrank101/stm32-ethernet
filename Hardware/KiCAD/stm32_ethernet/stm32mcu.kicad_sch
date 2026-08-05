@@ -5336,6 +5336,12 @@
 		(color 0 0 0 0)
 		(uuid "fe05bbac-e139-4e64-aa2a-b7bf69c3d24e")
 	)
+	(junction
+		(at 27.94 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff9cbac0-7299-476a-8cf7-82cca0482907")
+	)
 	(no_connect
 		(at 247.65 109.22)
 		(uuid "f3122912-80e2-4a52-98b6-f5e1f2b1772b")
@@ -5348,6 +5354,16 @@
 			(type default)
 		)
 		(uuid "cdeb3700-d2d2-46b9-8f61-afdc91363f24")
+	)
+	(wire
+		(pts
+			(xy 27.94 85.09) (xy 27.94 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06e53cee-3f06-4b59-9451-cc889539b9c0")
 	)
 	(wire
 		(pts
@@ -6031,6 +6047,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 102.87) (xy 99.06 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88f0357a-960f-48cd-8b89-4cbea47eda00")
+	)
+	(wire
+		(pts
 			(xy 185.42 149.86) (xy 185.42 148.59)
 		)
 		(stroke
@@ -6048,6 +6074,16 @@
 			(type default)
 		)
 		(uuid "90cc7601-8696-4bcc-80fb-cfe4124a9ec1")
+	)
+	(wire
+		(pts
+			(xy 27.94 85.09) (xy 38.1 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91aee097-e4eb-46a0-84a2-e6cebee46381")
 	)
 	(wire
 		(pts
@@ -6241,6 +6277,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 92.71) (xy 99.06 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be5dcccf-79a3-468d-b535-25048bbda3b0")
+	)
+	(wire
+		(pts
 			(xy 217.17 26.67) (xy 217.17 29.21)
 		)
 		(stroke
@@ -6248,6 +6294,16 @@
 			(type default)
 		)
 		(uuid "c02adb07-6c3b-4228-85e3-5f8dd95c5489")
+	)
+	(wire
+		(pts
+			(xy 27.94 95.25) (xy 27.94 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c27de76a-5e7e-4f7f-a5cf-5eeb9976a904")
 	)
 	(wire
 		(pts
@@ -6281,6 +6337,16 @@
 	)
 	(wire
 		(pts
+			(xy 83.82 92.71) (xy 99.06 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdc41a2f-70e6-4da7-bc13-5b08c7bfe984")
+	)
+	(wire
+		(pts
 			(xy 204.47 26.67) (xy 204.47 29.21)
 		)
 		(stroke
@@ -6298,6 +6364,16 @@
 			(type default)
 		)
 		(uuid "d3e3d430-50dd-45b7-9131-f9342714a988")
+	)
+	(wire
+		(pts
+			(xy 27.94 54.61) (xy 38.1 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d443844d-c0eb-4cdf-84ef-91f28abd2a38")
 	)
 	(wire
 		(pts
@@ -6468,6 +6544,26 @@
 			(type default)
 		)
 		(uuid "f1c6bce8-6b23-4bda-9c30-c562fbfe9cd6")
+	)
+	(wire
+		(pts
+			(xy 26.67 85.09) (xy 27.94 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f200e0b2-98ca-42da-803a-c0c38c9d6cfd")
+	)
+	(wire
+		(pts
+			(xy 27.94 52.07) (xy 27.94 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f20df746-fbc6-4a19-996e-a685971b696d")
 	)
 	(wire
 		(pts
@@ -7453,30 +7549,6 @@
 			)
 		)
 	)
-	(global_label "PE7"
-		(shape input)
-		(at 38.1 85.09 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "56959250-901a-41e4-8a28-efccf9ffd6a4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.4863 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "ETH_RXD3"
 		(shape input)
 		(at 100.33 90.17 0)
@@ -7573,30 +7645,6 @@
 			)
 		)
 	)
-	(global_label "PA15"
-		(shape input)
-		(at 83.82 82.55 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6470abdf-8532-4a06-8ca0-aa62c14d95d0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.5828 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "PE8"
 		(shape input)
 		(at 38.1 87.63 180)
@@ -7634,6 +7682,30 @@
 		(uuid "6bcd24a9-2492-452e-b2b8-51b45360601d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 227.8524 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "nRST"
+		(shape input)
+		(at 26.67 85.09 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "70448fe8-8ca3-4812-b09c-e397bfef21f3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 19.0887 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7786,6 +7858,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "SPI1_CS"
+		(shape input)
+		(at 83.82 82.55 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "90d47981-6993-47fd-8838-a368b0527a2c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 94.5461 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -8269,30 +8365,6 @@
 			)
 		)
 	)
-	(global_label "PB2"
-		(shape input)
-		(at 83.82 92.71 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b9cb0059-49ca-4bb1-aa96-65a016120f23")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 90.5547 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "PD7"
 		(shape input)
 		(at 38.1 128.27 180)
@@ -8653,30 +8725,6 @@
 			)
 		)
 	)
-	(global_label "VRef"
-		(shape input)
-		(at 38.1 54.61 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ec20a5ca-d63c-47aa-a00d-02a4c9bc4ee8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.9419 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
 	(global_label "PB6"
 		(shape input)
 		(at 83.82 102.87 0)
@@ -8939,7 +8987,7 @@
 			(uuid "1a8d8f15-4ecf-494c-9c53-03a4df08c01f")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR011")
 					(unit 1)
@@ -9016,7 +9064,7 @@
 			(uuid "a95eda4d-0a72-424a-842b-f0a757a40cc5")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR06")
 					(unit 1)
@@ -9107,7 +9155,7 @@
 			(uuid "34c53f8c-16e6-4277-a287-519ed9d21066")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "R1")
 					(unit 1)
@@ -9200,7 +9248,7 @@
 			(uuid "a55cb32f-ea77-4d54-9f44-948faf4bb17e")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C12")
 					(unit 1)
@@ -9293,9 +9341,86 @@
 			(uuid "b36a52dc-e9b8-45c3-8f39-0219741ba784")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 27.94 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e486821-4093-4054-bee0-c81099161ca6")
+		(property "Reference" "#PWR067"
+			(at 27.94 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VA"
+			(at 25.654 48.006 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 27.94 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "45c2509a-71ef-4d3f-9400-be25a1286925")
+		)
+		(instances
+			(project "stm32_ethernet"
+				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -9386,7 +9511,7 @@
 			(uuid "ddfef91c-c0ee-4e90-9167-ee7133d6f585")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "SW2")
 					(unit 1)
@@ -9479,7 +9604,7 @@
 			(uuid "59bc607a-f2b9-49b5-9b95-94ddfdd8d1d8")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "SW1")
 					(unit 1)
@@ -9572,7 +9697,7 @@
 			(uuid "09ff4093-360d-4f67-90d9-f72e05008f44")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C5")
 					(unit 1)
@@ -9665,7 +9790,7 @@
 			(uuid "b8de1f9b-9865-408e-8959-de28b3375a89")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C10")
 					(unit 1)
@@ -9755,7 +9880,7 @@
 			(uuid "fc20b399-21ea-4956-992a-acc7bfedda5e")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "R21")
 					(unit 1)
@@ -9833,7 +9958,7 @@
 			(uuid "c0e7c749-778c-4ec2-94e9-5b81628bba9f")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR070")
 					(unit 1)
@@ -9911,9 +10036,90 @@
 			(uuid "e2b97688-aa8e-4200-9de4-5d13fb752704")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 27.94 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25cc0458-4039-4f74-b3c5-673c9c7c3984")
+		(property "Reference" "R30"
+			(at 22.098 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 22.098 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 26.162 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 27.94 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "85bdc184-5fd2-4611-997a-5a1f23bac18c")
+		)
+		(pin "1"
+			(uuid "fc9fad09-91a9-4d64-b2a9-9a92520adf5a")
+		)
+		(instances
+			(project "stm32_ethernet"
+				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -9989,7 +10195,7 @@
 			(uuid "1d13bd32-4e68-45a3-a696-c649423ec629")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR013")
 					(unit 1)
@@ -10082,7 +10288,7 @@
 			(uuid "53e56091-62da-4f3f-b6e3-2db746e1ad0a")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C1")
 					(unit 1)
@@ -10172,7 +10378,7 @@
 			(uuid "64817c2b-3e02-4d58-9f47-4bc640319c7d")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "R23")
 					(unit 1)
@@ -10265,7 +10471,7 @@
 			(uuid "1e0d1904-6b98-4fb8-a318-5dbbfab5efe6")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "D1")
 					(unit 1)
@@ -10359,7 +10565,7 @@
 			(uuid "8a15dd5d-1632-4ed8-91b0-62487f9d8694")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "U2")
 					(unit 1)
@@ -10437,7 +10643,7 @@
 			(uuid "f749b9e8-414a-465b-84c4-c1cc847eb9be")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR021")
 					(unit 1)
@@ -10515,7 +10721,7 @@
 			(uuid "4862cd06-ed21-4ffe-ab98-3978daff7362")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR069")
 					(unit 1)
@@ -10605,7 +10811,7 @@
 			(uuid "6b39429d-f4ee-494e-bc4a-1cbc428a21b2")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "R26")
 					(unit 1)
@@ -10992,7 +11198,7 @@
 			(uuid "470642f3-e487-48a4-9fd2-51a7d0b1e73b")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "U1")
 					(unit 1)
@@ -11085,7 +11291,7 @@
 			(uuid "dfbe03ff-b728-4741-af87-f733cc7eeb18")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C3")
 					(unit 1)
@@ -11163,7 +11369,7 @@
 			(uuid "381e5d48-26ea-4480-baec-f53d7bfa6428")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR02")
 					(unit 1)
@@ -11241,9 +11447,87 @@
 			(uuid "07431eff-2372-4c90-8aea-b3e9a1168de2")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 27.94 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "547d449c-b8d4-4116-81c5-5e2102847e4c")
+		(property "Reference" "#PWR071"
+			(at 27.94 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 27.94 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 27.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d067888-506b-4bc4-8d63-d8a3250d19df")
+		)
+		(instances
+			(project "stm32_ethernet"
+				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -11333,7 +11617,7 @@
 			(uuid "1a95fcec-941f-4320-b905-2f03d38ced94")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C14")
 					(unit 1)
@@ -11410,7 +11694,7 @@
 			(uuid "33746f21-fdcc-4b38-b8fa-a72abb8d016c")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR04")
 					(unit 1)
@@ -11487,7 +11771,7 @@
 			(uuid "75802c14-3708-4468-b05a-0db12cb2ce10")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR01")
 					(unit 1)
@@ -11580,7 +11864,7 @@
 			(uuid "184a3e7c-e04c-48f8-9e18-219066623e19")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C9")
 					(unit 1)
@@ -11658,7 +11942,7 @@
 			(uuid "a8075684-ec5b-4d9c-8407-301f454c8f62")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR038")
 					(unit 1)
@@ -11736,7 +12020,7 @@
 			(uuid "69a64a09-6837-482d-8fa1-abbec111bf33")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR020")
 					(unit 1)
@@ -11767,7 +12051,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" ".22uF"
+		(property "Value" "2.2uF"
 			(at 274.32 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11811,7 +12095,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C415703"
+		(property "LCSC Part #" ""
 			(at 270.51 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -11829,9 +12113,91 @@
 			(uuid "863bc988-65bf-4776-ba46-0f140dcda1b8")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 99.06 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7a95d185-4147-45bd-a780-002d983eb54b")
+		(property "Reference" "R28"
+			(at 101.6 96.5199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 101.6 99.0599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 97.282 97.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 99.06 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "41420a0d-d784-4ad5-9ee4-ee9fbf5ebc4c")
+		)
+		(pin "1"
+			(uuid "cc831181-f110-4ee0-b21b-5d69d2b2c369")
+		)
+		(instances
+			(project "stm32_ethernet"
+				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -11922,7 +12288,7 @@
 			(uuid "12355fd5-a43d-423e-9b3c-dc9bd19c2dbb")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C11")
 					(unit 1)
@@ -12000,7 +12366,7 @@
 			(uuid "bdf0ec4c-270f-4a15-b311-edac6b07a04b")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR05")
 					(unit 1)
@@ -12031,7 +12397,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" ".22uF"
+		(property "Value" "2.2uF"
 			(at 274.32 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12075,7 +12441,7 @@
 				)
 			)
 		)
-		(property "LCSC Part #" "C415703"
+		(property "LCSC Part #" ""
 			(at 270.51 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -12093,7 +12459,7 @@
 			(uuid "2d1aafaa-f78e-4fd0-a1df-f63ed26c3a86")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C32")
 					(unit 1)
@@ -12186,7 +12552,7 @@
 			(uuid "b5f0e025-9001-45ac-bd9e-d3ccfe61a513")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "R29")
 					(unit 1)
@@ -12217,14 +12583,15 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 63.5 184.15 0)
+		(property "Value" "GND1"
+			(at 66.04 180.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -12264,7 +12631,7 @@
 			(uuid "b4cd6532-8053-496c-ab5a-58620fa50df6")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR010")
 					(unit 1)
@@ -12354,7 +12721,7 @@
 			(uuid "0c0f4f30-534a-4dd1-a897-1e125f407ff4")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "R24")
 					(unit 1)
@@ -12432,7 +12799,7 @@
 			(uuid "4015990b-04db-4b92-822b-ace82fdf6caa")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR014")
 					(unit 1)
@@ -12523,7 +12890,7 @@
 			(uuid "66a1a177-9091-4a51-a4f6-d4a6b9ff766d")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "FB1")
 					(unit 1)
@@ -12616,7 +12983,7 @@
 			(uuid "5332e5d9-ca6d-43bb-bf50-d2df6825cd39")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C16")
 					(unit 1)
@@ -12708,7 +13075,7 @@
 			(uuid "46a9006e-c39e-4cec-8e09-7a592ecba2ee")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C13")
 					(unit 1)
@@ -12786,7 +13153,7 @@
 			(uuid "42be92f8-7bae-409f-b6ab-a9b36b4153f8")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR015")
 					(unit 1)
@@ -12864,7 +13231,7 @@
 			(uuid "072d3d45-07d5-4339-bb6d-1a5c18e640a1")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR022")
 					(unit 1)
@@ -12957,7 +13324,7 @@
 			(uuid "dce92a5a-01d7-4404-9ad4-50f4aa3bda1b")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C4")
 					(unit 1)
@@ -12998,7 +13365,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_Micro-B_Amphenol_10103594-0001LF_Horizontal"
+		(property "Footprint" "Connector_USB:USB_Micro-B_Amphenol_10118194-0001LF_Horizontal"
 			(at 241.3 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13061,7 +13428,7 @@
 			(uuid "1cfca5e2-199c-4fd0-a325-32a9ccc7f80d")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "J1")
 					(unit 1)
@@ -13139,7 +13506,7 @@
 			(uuid "aab849d8-ad47-4e6c-9054-c32d5564d0f4")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR019")
 					(unit 1)
@@ -13217,7 +13584,7 @@
 			(uuid "3e1b2e83-336d-45f0-840a-7665c1dda9ba")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR03")
 					(unit 1)
@@ -13310,7 +13677,7 @@
 			(uuid "5273d9b7-c008-40ff-b79f-c2c9bc1abf91")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "D4")
 					(unit 1)
@@ -13388,7 +13755,7 @@
 			(uuid "7c279fdb-cb7a-4d0e-8202-00a3fce20df1")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR023")
 					(unit 1)
@@ -13478,7 +13845,7 @@
 			(uuid "b1928cf8-4dde-408a-babc-c04bf381ef9b")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "R25")
 					(unit 1)
@@ -13556,7 +13923,7 @@
 			(uuid "ade8b7ff-9c06-4aad-963b-2d8fe9ec4c5a")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR07")
 					(unit 1)
@@ -13646,7 +14013,7 @@
 			(uuid "505f8c5e-2942-45c3-99d5-67ad869d566c")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "R22")
 					(unit 1)
@@ -13725,7 +14092,7 @@
 			(uuid "d2470292-766c-4a3e-9e9a-4e0c7d7316c6")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR012")
 					(unit 1)
@@ -13803,7 +14170,7 @@
 			(uuid "409025cc-fac4-4831-b3b8-34bb3679f710")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR018")
 					(unit 1)
@@ -13896,7 +14263,7 @@
 			(uuid "2166f8bb-1be5-4712-a654-3fe75fcb23bf")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C8")
 					(unit 1)
@@ -13957,7 +14324,7 @@
 				)
 			)
 		)
-		(property "Description" "Four pin crystal, GND on pins 2 and 4"
+		(property "Description" "SER4069CT-ND"
 			(at 146.05 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -13992,7 +14359,7 @@
 			(uuid "2e116129-0953-446b-a2cd-bc85fad6998f")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "Y1")
 					(unit 1)
@@ -14085,7 +14452,7 @@
 			(uuid "faae1f2e-5ef2-486d-b729-5f4f0c467ce6")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C15")
 					(unit 1)
@@ -14178,7 +14545,7 @@
 			(uuid "2bfdea9b-d1ea-43d0-b0c9-37e7a9d9c27f")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C7")
 					(unit 1)
@@ -14268,7 +14635,7 @@
 			(uuid "5b6f8f53-3c1a-474c-8498-5b492634b94e")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "R20")
 					(unit 1)
@@ -14346,7 +14713,7 @@
 			(uuid "70929be7-cb01-4329-9614-75f315b2e634")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR016")
 					(unit 1)
@@ -14439,7 +14806,7 @@
 			(uuid "dffbe3af-e7bb-4d75-9435-055e40bcb78a")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "C6")
 					(unit 1)
@@ -14517,9 +14884,87 @@
 			(uuid "e633b59a-c2fa-47d1-b814-ce3ffeafda98")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 99.06 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f18ac91e-77b8-4bd1-9932-adee3062dc32")
+		(property "Reference" "#PWR026"
+			(at 99.06 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 99.06 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 99.06 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6772a6c8-a503-408b-9ee7-a692127db12f")
+		)
+		(instances
+			(project "stm32_ethernet"
+				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -14610,7 +15055,7 @@
 			(uuid "f985110b-c253-490d-aa9c-6a92baa77c75")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "R3")
 					(unit 1)
@@ -14703,7 +15148,7 @@
 			(uuid "393fca07-1923-4c40-a780-7c9a55d73d0b")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "D2")
 					(unit 1)
@@ -14781,7 +15226,7 @@
 			(uuid "5af33b2e-2e3d-4dae-ab29-bd026ef92c33")
 		)
 		(instances
-			(project "stm32_ethernet_dongle"
+			(project "stm32_ethernet"
 				(path "/cda6b488-cd16-4535-8f08-b5cdab4eaffc/858953df-2a2d-4214-803c-b1a1ca3fb279"
 					(reference "#PWR054")
 					(unit 1)
